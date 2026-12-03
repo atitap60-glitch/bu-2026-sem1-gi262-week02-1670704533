@@ -23,12 +23,23 @@ namespace Assignment
 
         public void LCT01_SyntaxArray()
         {
-            throw new System.NotImplementedException();
+            string[] ironManSuit = new string[2];
+            ironManSuit[0] = "Mark I";
+            ironManSuit[1] = "Mark II";
+
+            string tonyStarkWear = ironManSuit[0];
+            Debug.Log($"TonyStark wear {tonyStarkWear}");
+            Debug.Log($"Size {ironManSuit.Length}");
         }
 
         public void LCT02_ArrayInitialize()
         {
-            throw new System.NotImplementedException();
+            string[] spiderManSuits = new string[] { "Classic", "Black suit", "Iron spider" };
+
+            string[] batManSuits = new string[2] { "Classic", "White bat"};
+
+            Debug.Log(batManSuits[0]);
+            Debug.Log(batManSuits[1]);
         }
 
         /*
@@ -47,7 +58,15 @@ namespace Assignment
          */
         public void LCT03_SyntaxLoop()
         {
-            throw new System.NotImplementedException();
+            for (int i = 1; i < 10; i++)
+            {
+                Debug.Log(i);
+            }
+
+            for (int i = 1; i < 10; i += 2)
+            {
+                Debug.Log(i);
+            }
         }
 
         /*
@@ -79,7 +98,10 @@ namespace Assignment
         public string[] lct04_ironManSuitNames;
         public void LCT04_LoopAndArray()
         {
-            throw new System.NotImplementedException();
+            for (int i = 0; i < lct04_ironManSuitNames.Length; i++)
+            {
+                Debug.Log(lct04_ironManSuitNames[i]);
+            }
         }
 
         /*
@@ -114,7 +136,23 @@ namespace Assignment
          */
         public void LCT05_Syntax2DArray()
         {
-            throw new System.NotImplementedException();
+            int[,] my2DArray = new int[3, 4] {
+                { 1, 2, 3, 0 },
+                { 4, 5, 6, 0 },
+                { 7, 8, 9, 0 }
+            };
+
+            Debug.Log(my2DArray.GetLength(0));
+            Debug.Log(my2DArray.GetLength(1));
+            Debug.Log(my2DArray[0, 2]);
+
+            for (int row = 0; row < my2DArray.GetLength(0); row++)
+            {
+                for (int col = 0; col < my2DArray.GetLength(1); col++)
+                {
+                    Debug.Log(my2DArray[row, col]);
+                }
+            }
         }
 
         /*
